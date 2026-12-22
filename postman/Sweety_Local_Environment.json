@@ -1,0 +1,51 @@
+{
+  "id": "b6d9f7b2-9a10-4f7c-8c1e-sweety-local-env",
+  "name": "Sweety Local Environment",
+  "values": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "token",
+      "value": "",
+      "type": "secret",
+      "enabled": true
+    },
+    {
+      "key": "readingId",
+      "value": "",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "demoEmail",
+      "value": "demo@sweety.app",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "demoPassword",
+      "value": "Demo@12345",
+      "type": "secret",
+      "enabled": true
+    },
+    {
+      "key": "testDate",
+      "value": "2025-01-15",
+      "type": "default",
+      "enabled": true
+    },
+    {
+      "key": "testMonth",
+      "value": "2025-01",
+      "type": "default",
+      "enabled": true
+    }
+  ],
+  "_postman_variable_scope": "environment",
+  "_postman_exported_at": "2026-12-22T11:00:00.000Z",
+  "_postman_exported_using": "Postman/11.0.0"
+}
